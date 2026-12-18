@@ -10,7 +10,7 @@ CREATE TABLE Joueur(
    PRIMARY KEY(NumLicence)
 );
 
-CREATE TABLE Match(
+CREATE TABLE Match_(
    IdMatch INT AUTO_INCREMENT,
    Date_ DATETIME,
    Adversaire VARCHAR(50),

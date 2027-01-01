@@ -5,7 +5,7 @@ namespace App\Controleur;
 class CreerUnJoueur extends InterfacePDO {
 
     public function executer($licence, $nom, $prenom, $dateDeNaissance, $poids, $taille, $statut, $note) {
-        $reqInsertion = $this->linkpdo->prepare('INSERT INTO joueur(NumLicence, Nom, Prenom, DateNaissance, Poids, Taille, Statut, NotePersonnelle) VALUES(:licence, :nom, :prenom, :dateNaissance, :poids, :taille, :statut, :note)');
+        $reqInsertion = $this->linkpdo->prepare('INSERT INTO Joueur(NumLicence, Nom, Prenom, DateNaissance, Poids, Taille, Statut, NotePersonnelle) VALUES(:licence, :nom, :prenom, :dateNaissance, :poids, :taille, :statut, :note)');
         try {
             $reqInsertion->execute(array('licence' => $licence,
                                     'nom' => $nom,

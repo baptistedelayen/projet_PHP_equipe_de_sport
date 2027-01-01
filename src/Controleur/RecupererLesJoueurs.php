@@ -7,7 +7,7 @@ use App\Modele\Joueur;
 class RecupererLesJoueurs extends InterfacePDO {
 
     public function executer() {
-        $reqSelection = $this->linkpdo->prepare('SELECT * FROM joueur');
+        $reqSelection = $this->linkpdo->prepare('SELECT * FROM Joueur');
         $reqSelection->execute();
 
         $joueurs = [];

@@ -1,6 +1,6 @@
 <?php
 
-namespace App/Modele;
+namespace App\Modele;
 
 class Match {
     private $idMatch;

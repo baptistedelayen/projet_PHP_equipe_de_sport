@@ -1,5 +1,7 @@
 <?php
 
+namespace App/Modele;
+
 class Participation {
     private $joueur;
     private $match;

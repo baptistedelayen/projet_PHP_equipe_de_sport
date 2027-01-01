@@ -1,5 +1,7 @@
 <?php
 
+namespace App/Modele;
+
 class Match {
     private $idMatch;
     private $date;

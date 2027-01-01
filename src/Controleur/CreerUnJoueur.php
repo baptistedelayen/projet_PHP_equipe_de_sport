@@ -2,8 +2,6 @@
 
 namespace App\Controleur;
 
-use App\Modele\Joueur;
-
 class CreerUnJoueur extends InterfacePDO {
 
     public function executer($licence, $nom, $prenom, $dateDeNaissance, $poids, $taille, $statut, $note) {
@@ -18,13 +16,12 @@ class CreerUnJoueur extends InterfacePDO {
                                     'statut' => $statut,
                                     'note' => $note));
             echo 'Joueur ajouté !';
-        } catch(Exception $e) {
+        } catch(\Exception $e) {
             echo 'Ajout impossible<br>';
             die('Erreur : ' . $e->getMessage());
         }
     }
 
 }
-
 
 ?>

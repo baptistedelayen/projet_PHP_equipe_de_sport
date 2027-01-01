@@ -2,7 +2,7 @@
 
 namespace App\Modele;
 
-class Match {
+class Rencontre {
     private $idMatch;
     private $date;
     private $adversaire;

@@ -29,3 +29,12 @@ CREATE TABLE Participer(
    FOREIGN KEY(NumLicence) REFERENCES Joueur(NumLicence),
    FOREIGN KEY(IdMatch) REFERENCES Match_(IdMatch)
 );
+
+CREATE TABLE Utilisateur(
+   Id_Utilisateur INT AUTO_INCREMENT,
+   Email VARCHAR(50),
+   Mot_de_passe_hash VARCHAR(50),
+   Nom VARCHAR(50),
+   Prenom VARCHAR(50),
+   PRIMARY KEY(Id_Utilisateur)
+);
